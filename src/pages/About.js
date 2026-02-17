@@ -1,6 +1,7 @@
 import React from 'react';
 import { Target, Award, ShieldCheck, Users, Heart } from 'lucide-react';
 import { motion } from 'framer-motion';
+import second_pic from '../assets/second_pic.jpeg';
 
 const About = () => {
   return (
@@ -26,7 +27,7 @@ const About = () => {
             <div className="position-relative">
                <div className="bg-primary rounded-5 position-absolute top-0 start-0 w-100 h-100 opacity-10 rotate-3"></div>
                <img 
-                src="https://img.freepik.com/free-vector/hostel-dorm-interior-empty-room-with-bunk-beds_107791-6401.jpg" 
+                src={second_pic} 
                 alt="Modern Dormitory" 
                 className="img-fluid rounded-5 shadow-lg position-relative z-1 border"
               />
